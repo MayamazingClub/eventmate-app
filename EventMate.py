@@ -993,7 +993,7 @@ def render_legal_footer():
         st.markdown(
             """
             <div class="legal-box">
-                <span class="sticker-pink">NUTZUNGSBEDINGGEN</span>
+                <span class="sticker-pink">NUTZUNGSBEDINGUNGEN</span>
                 <h4 style="margin:6px 0 4px 0;">AGB / Nutzungsbedingungen</h4>
                 <p style="margin:0 0 6px 0;">
                     <b>1. Testzweck:</b> Diese Anwendung ist ein nicht-kommerzieller Hochschul-Prototyp zu Testzwecken. Es werden keine realen Tickets verkauft oder ausgestellt.
@@ -1532,7 +1532,7 @@ else:
                 STUTTGART<br>SUNSET SESSIONS
             </div>
             <div style="font-size:0.9rem; font-weight:700; margin-top:6px; color:#FFFDF7;">
-                24. Juli 2027 • Killesberg, Stuttgart
+24. Juli 2027 • Killesberg, Stuttgart
             </div>
         </div>
         """,
